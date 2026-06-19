@@ -43,12 +43,15 @@ const SPAWN_COLOR = new THREE.Color('#CFFBFF')
 
 /**
  * Radius multiplier along the body: slight bulge behind the head, ring
- * grooves over the trunk, tail tapering to a point — plus a traveling
+ * grooves over the trunk, tail rounding off in a dome — plus a traveling
  * "swallow" bulge for each recently eaten food (positions in 0..1).
  */
 function radiusProfile(t: number, grooves: number, swallows: number[]): number {
   const bulge = 0.32 * Math.exp(-(((t - 0.07) / 0.09) ** 2))
-  const taper = 1 - THREE.MathUtils.smoothstep(t, 0.62, 1.0) * 0.93
+  // Körper bleibt lang dick; nur das letzte Stück rundet sich als Kuppel ab.
+  const tailStart = 0.82
+  const u = THREE.MathUtils.clamp((t - tailStart) / (1 - tailStart), 0, 1)
+  const taper = Math.sqrt(1 - u * u) // Viertelkreis → rundes Schwanzende
   const grooveFade =
     THREE.MathUtils.smoothstep(t, 0.04, 0.14) * (1 - THREE.MathUtils.smoothstep(t, 0.7, 0.95))
   const groove = 0.07 * Math.sin(t * grooves * Math.PI * 2) * grooveFade
