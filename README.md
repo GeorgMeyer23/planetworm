@@ -15,31 +15,16 @@ npm run dev
 - Client: http://localhost:5173 (Vite picks the next free port if taken — check the terminal)
 - Server: ws://localhost:3001
 
-Open the URL in 2+ browser tabs to play multiplayer. A solo round starts
-automatically after 30s of waiting.
-
 ## Docker
 
 A single image bundles the built client and the game server — the server serves
 the static client and the WebSocket on one port (3001).
 
 ```bash
-docker build -t planetworm .
-docker run --rm -p 3001:3001 planetworm
-```
-
-Or with Compose (bind-mounts `highscores.json` so the table persists):
-
-```bash
 docker compose up --build
 ```
 
 Then open http://localhost:3001.
-
-The highscore table lives in `highscores.json`. Compose bind-mounts it into the
-container so existing scores load at boot and new ones are written back to the
-file. Override the location with `HIGHSCORES_FILE`; for plain `docker run`, mount
-the file yourself, e.g. `-v "$PWD/highscores.json:/app/highscores.json"`.
 
 ## Controls
 
@@ -71,7 +56,6 @@ the file yourself, e.g. `-v "$PWD/highscores.json:/app/highscores.json"`.
 ```bash
 npm run dev:server          # in one terminal
 npx tsx scripts/smoke.ts    # headless 2-player integration test
+scripts/browser-check.mjs   # optional Playwright visual check
 ```
 
-`scripts/browser-check.mjs` is an optional Playwright visual check (see its
-header for setup).
