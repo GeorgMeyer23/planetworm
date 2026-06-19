@@ -1,0 +1,14 @@
+services:
+  planetworm:
+    build: .
+    image: planetworm
+    ports:
+      - "3001:3001"
+    environment:
+      NODE_ENV: production
+    # Bind-mount the repo's highscores.json so existing scores load at boot and
+    # new ones persist back to the file on the host. (The file must exist — it's
+    # committed in the repo; `echo '[]' > highscores.json` to start fresh.)
+    volumes:
+      - ./highscores.json:/app/highscores.json
+    restart: unless-stopped

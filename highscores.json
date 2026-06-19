@@ -1,0 +1,229 @@
+{
+  "verdant": [
+    {
+      "name": "Georg",
+      "score": 115,
+      "date": "2026-06-13T21:08:52.152Z"
+    },
+    {
+      "name": "Georg",
+      "score": 94,
+      "date": "2026-06-13T19:44:01.835Z"
+    },
+    {
+      "name": "Georg",
+      "score": 89,
+      "date": "2026-06-13T19:57:31.284Z"
+    },
+    {
+      "name": "Georg",
+      "score": 85,
+      "date": "2026-06-13T18:00:53.466Z"
+    },
+    {
+      "name": "Georg",
+      "score": 85,
+      "date": "2026-06-13T19:41:49.271Z"
+    },
+    {
+      "name": "Georg",
+      "score": 84,
+      "date": "2026-06-13T19:59:45.239Z"
+    },
+    {
+      "name": "Georg",
+      "score": 80,
+      "date": "2026-06-14T20:04:35.857Z"
+    },
+    {
+      "name": "fabian",
+      "score": 77,
+      "date": "2026-06-15T07:35:50.583Z"
+    },
+    {
+      "name": "Georg",
+      "score": 72,
+      "date": "2026-06-12T21:12:19.834Z"
+    },
+    {
+      "name": "Georg",
+      "score": 71,
+      "date": "2026-06-13T05:34:44.982Z"
+    }
+  ],
+  "dunes": [
+    {
+      "name": "Georg",
+      "score": 111,
+      "date": "2026-06-14T19:49:00.857Z"
+    },
+    {
+      "name": "Georg",
+      "score": 76,
+      "date": "2026-06-14T15:54:08.537Z"
+    },
+    {
+      "name": "Georg",
+      "score": 70,
+      "date": "2026-06-15T07:55:46.357Z"
+    },
+    {
+      "name": "Georg",
+      "score": 67,
+      "date": "2026-06-15T07:15:53.916Z"
+    },
+    {
+      "name": "Georg",
+      "score": 58,
+      "date": "2026-06-14T14:11:33.681Z"
+    },
+    {
+      "name": "dsadsa",
+      "score": 17,
+      "date": "2026-06-18T08:17:12.711Z"
+    },
+    {
+      "name": "Georg",
+      "score": 16,
+      "date": "2026-06-14T18:44:08.368Z"
+    },
+    {
+      "name": "Georg",
+      "score": 12,
+      "date": "2026-06-14T08:25:35.155Z"
+    },
+    {
+      "name": "Peter",
+      "score": 11,
+      "date": "2026-06-15T06:54:27.792Z"
+    },
+    {
+      "name": "Georg",
+      "score": 10,
+      "date": "2026-06-15T06:54:27.791Z"
+    }
+  ],
+  "meadow": [
+    {
+      "name": "Georg",
+      "score": 143,
+      "date": "2026-06-14T09:43:09.149Z"
+    },
+    {
+      "name": "Georg",
+      "score": 98,
+      "date": "2026-06-14T18:59:51.521Z"
+    },
+    {
+      "name": "Peter",
+      "score": 71,
+      "date": "2026-06-15T07:00:40.248Z"
+    },
+    {
+      "name": "Georg",
+      "score": 64,
+      "date": "2026-06-14T13:25:52.500Z"
+    },
+    {
+      "name": "Georg",
+      "score": 49,
+      "date": "2026-06-14T12:35:47.991Z"
+    },
+    {
+      "name": "Georg",
+      "score": 47,
+      "date": "2026-06-14T16:01:10.096Z"
+    },
+    {
+      "name": "Georg",
+      "score": 47,
+      "date": "2026-06-14T18:57:48.923Z"
+    },
+    {
+      "name": "Georg",
+      "score": 46,
+      "date": "2026-06-14T15:09:55.463Z"
+    },
+    {
+      "name": "Peter",
+      "score": 45,
+      "date": "2026-06-15T06:49:07.557Z"
+    },
+    {
+      "name": "Georg",
+      "score": 41,
+      "date": "2026-06-15T07:25:31.295Z"
+    }
+  ],
+  "ashlands": [
+    {
+      "name": "Georg",
+      "score": 66,
+      "date": "2026-06-14T15:56:07.820Z"
+    },
+    {
+      "name": "Georg",
+      "score": 30,
+      "date": "2026-06-14T20:01:33.682Z"
+    },
+    {
+      "name": "Georg",
+      "score": 25,
+      "date": "2026-06-14T09:47:14.907Z"
+    },
+    {
+      "name": "Georg",
+      "score": 12,
+      "date": "2026-06-14T20:02:02.083Z"
+    },
+    {
+      "name": "Georg",
+      "score": 10,
+      "date": "2026-06-14T20:00:29.897Z"
+    }
+  ],
+  "tundra": [
+    {
+      "name": "Georg",
+      "score": 84,
+      "date": "2026-06-14T13:31:45.554Z"
+    },
+    {
+      "name": "Georg",
+      "score": 24,
+      "date": "2026-06-14T19:50:04.186Z"
+    },
+    {
+      "name": "Georg",
+      "score": 23,
+      "date": "2026-06-14T19:51:00.457Z"
+    }
+  ],
+  "moon": [
+    {
+      "name": "Georg",
+      "score": 138,
+      "date": "2026-06-14T18:25:30.817Z"
+    },
+    {
+      "name": "Georg",
+      "score": 32,
+      "date": "2026-06-14T16:19:04.287Z"
+    },
+    {
+      "name": "Georg",
+      "score": 31,
+      "date": "2026-06-14T16:45:04.157Z"
+    },
+    {
+      "name": "Georg",
+      "score": 16,
+      "date": "2026-06-14T17:43:05.935Z"
+    },
+    {
+      "name": "Georg",
+      "score": 11,
+      "date": "2026-06-14T17:29:38.986Z"
+    }
+  ]
+}
