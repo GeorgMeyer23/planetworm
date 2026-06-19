@@ -94,7 +94,7 @@ export const WORLDS: WorldDef[] = [
     bushColors: ['#7BD64A', '#8FE05C', '#6BBF3A', '#A6E86E'],
     accent: '#44FF88',
     blurb: 'Lush & balanced',
-    heightScale: 0.8, // slightly gentler relief
+    heightScale: 0.45, // strongly flattened relief
   },
   {
     id: 'dunes',
